@@ -1,0 +1,17 @@
+[package]
+name = "reel-py"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+description = "AnySystem-style Python processes with real state cloning and no history replay"
+
+[dependencies]
+reel = { path = "../reel" }
+
+[dev-dependencies]
+stats_alloc = "0.1.10"
+
+[[bench]]
+name = "callbacks"
+harness = false
